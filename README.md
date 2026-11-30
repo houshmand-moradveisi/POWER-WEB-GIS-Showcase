@@ -39,7 +39,7 @@ Full browser-based editing capabilities eliminating reliance on desktop GIS for 
 * **Longest Branch Detection:** Automated identification, length calculation, and highlighting of the **longest branch** on any selected feeder.
 * **Advanced Network Tracing:** Fast upstream, downstream, and point-to-point tracing algorithms calculating exact line lengths and connected equipment from high-voltage substations down to end-consumer meters.
 
-<img width="1503" height="869" alt="تریس" src="https://github.com/user-attachments/assets/df2949fa-8716-4f27-8250-4a8c90f438d6" />
+<img width="1503" height="865" alt="تریس" src="https://github.com/user-attachments/assets/1e31a26a-364b-4d85-be80-ac1f845f9270" />
 
 ---
 
