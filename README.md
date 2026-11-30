@@ -2,7 +2,7 @@
 
 A comprehensive, high-performance, and bilingual (**English / Persian**) Enterprise Web GIS platform engineered from scratch for visualization, spatial intelligence, data quality auditing, and integrated lifecycle management of electrical distribution networks across **70+ specialized spatial layers**.
 
-🎥 **[Watch All Live Demo Videos on My LinkedIn Profile](https://www.linkedin.com/in/YOUR-LINKEDIN-URL/recent-activity/all/)**
+🎥 **[Watch All Live Demo Videos on My LinkedIn Profile](https://www.linkedin.com/in/houshmand-moradveisi-63236290/)**
 
 <img width="1503" height="867" alt="نمای کلی" src="https://github.com/user-attachments/assets/19d2c6e0-6466-483c-9ad2-ed751fab4a07" />
 
@@ -29,6 +29,7 @@ Full browser-based editing capabilities eliminating reliance on desktop GIS for 
 * **Feature Creation & Geometry Editing:** Draw, insert, modify, and delete spatial features and attributes directly on the web map with layer-specific validation rules.
 * **Bulk Editing & Staged Commit Queue:** Select hundreds or thousands of assets (e.g., along a traced feeder) for batch attribute updates, safely held in a staged change queue before transactional commit to the database.
 
+<img width="1503" height="867" alt="ویرایشگر" src="https://github.com/user-attachments/assets/cf9d6581-9ee4-4692-9dd2-fa0b1461f3ad" />
 
 
 ---
@@ -59,13 +60,19 @@ Full browser-based editing capabilities eliminating reliance on desktop GIS for 
 
 ---
 
-### 🔍 Enterprise Search, BI Report Builder & 70+ Layer Excel Cross-Matching
-* **Unified Spatial & Attribute Search:** Combine complex conditional queries (*Select By Attributes*) with spatial relationships (*Intersect, Within, etc.*) simultaneously across **70+ utility layers**.
-* **Dynamic Pivot Reports & Charts:** Build interactive multi-region pivot tables and visual charts with direct export to Excel, CSV, Shapefile, GeoPackage, and WKT.
-* **Automated Excel Reconciliation:** Upload any operational or work-order Excel sheet and cross-match records against **70+ spatial layers** in seconds—generating structured Excel outputs plus instant **Cluster** and **Heatmap** layers on the map.
+### 🔍 Enterprise Search Engine (Spatial & Attribute Integration)
+A unified query and reporting engine combining complex conditional attribute filters (**Select By Attributes**) with advanced spatial relationships (**Intersect, Within, Buffer, etc.**) across **70+ utility layers** simultaneously—enabling engineers to generate integrated spatial-descriptive reports and highlight matching assets directly on the map.
 
-<img width="1221" height="861" alt="داشبورد2" src="https://github.com/user-attachments/assets/8867e9a9-8f9d-403f-a0f0-ef25c4168211" />
-<img width="943" height="619" alt="تطبیق فایل" src="https://github.com/user-attachments/assets/9cfd6b0e-bd0e-4e09-95b2-64bb007d41e9" />
+<img width="923" height="593" alt="مکانی توصیفی" src="https://github.com/user-attachments/assets/6dd6d56d-f8c4-4273-b4ed-33acfea25c2e" />
+
+---
+
+### 📈 BI Report Builder, Smart Export & 70+ Layer Excel Cross-Matching
+- **Dynamic Pivot Reports & Charts:** Build interactive multi-region pivot tables and visual charts with direct export of spatial/descriptive data into **Excel, CSV, Shapefile, GeoPackage, and WKT**.
+- **Automated Excel Reconciliation:** Upload any operational or work-order Excel sheet and cross-match records against **70+ spatial layers** in seconds—generating structured Excel outputs plus instant **Cluster** and **Heatmap** layers on the map.
+
+<img width="1221" height="861" alt="BI Report Builder & Charts" src="https://github.com/user-attachments/assets/8867e9a9-8f9d-403f-a0f0-ef25c4168211" />
+<img width="943" height="619" alt="70+ Layer Excel Cross-Matching" src="https://github.com/user-attachments/assets/9cfd6b0e-bd0e-4e09-95b2-64bb007d41e9" />
 
 ---
 
