@@ -30,10 +30,8 @@ A completely overhauled decision-support command center uniting **attribute gove
 - **Work Order & Spatial Change Detection:** Live monitoring of GIS update percentages (Engineering, Customers, Operations), pending/overdue work orders, interactive historical trend comparisons, and geometry/attribute edit tracking—complete with **Presentation Mode**.
 - **Interactive District Benchmarking & Exports:** District-by-district drill-down tables, sortable leaderboards, and one-click multi-format exports (**multi-sheet Excel, CSV, PDF, and ZIP chart packages**).
 
-
-<img width="2254" height="1293" alt="Screenshot 2026-12-28 125310" src="https://github.com/user-attachments/assets/5c46d305-1b98-4a5c-8070-ece585d891e5" />
 <img width="2254" height="1312" alt="Screenshot 2026-12-28 125133" src="https://github.com/user-attachments/assets/8186ccc2-2219-4e66-b3e6-737e9bfe7a27" />
-
+<img width="2254" height="1293" alt="Screenshot 2026-12-28 125310" src="https://github.com/user-attachments/assets/5c46d305-1b98-4a5c-8070-ece585d891e5" />
 
 
 ---
